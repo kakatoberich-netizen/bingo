@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BingoJob Cambodia | កំពុងវិភាគ</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="page page--immersive">
+    <main class="page-shell page-shell--immersive">
+      <section class="immersive-stage">
+        <div class="immersive-brand">
+          <div class="brand-lockup brand-lockup--light">
+            <div class="brand-mark">B</div>
+            <div class="brand-copy">
+              <div class="brand-name">BingoJob Cambodia</div>
+              <div class="brand-note">ពិនិត្យតម្លៃ CV</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="immersive-copy">
+          <div class="hero-kicker hero-kicker--light">AI កំពុងវិភាគ</div>
+          <h1 class="immersive-title">កំពុងមើល CV របស់អ្នក...</h1>
+          <p class="immersive-description">បន្តិចទៀត នឹងប្រាប់ថាវាមានតម្លៃប៉ុន្មាននៅទីផ្សារ។</p>
+        </div>
+
+        <div id="progressRing" class="progress-ring" style="--progress: 18">
+          <div class="progress-ring__inner">
+            <div id="progressValue" class="progress-ring__value">18%</div>
+            <div class="progress-ring__label">AI កំពុងធ្វើការ</div>
+          </div>
+        </div>
+
+        <div class="step-list">
+          <div class="step-item is-active" data-step>
+            <span class="step-icon"></span>
+            <div>
+              <strong>អានខ្លឹមសារ CV</strong>
+              <p>យើងកំពុងយកចំណុចសំខាន់ៗពីបទពិសោធន៍របស់អ្នក។</p>
+            </div>
+          </div>
+          <div class="step-item" data-step>
+            <span class="step-icon"></span>
+            <div>
+              <strong>រកសញ្ញាប្រាក់ខែ</strong>
+              <p>មើលទិសដៅការងារ បទពិសោធន៍ ភាសា និងលទ្ធផលដែលមានលេខ។</p>
+            </div>
+          </div>
+          <div class="step-item" data-step>
+            <span class="step-icon"></span>
+            <div>
+              <strong>បង្កើតរបាយការណ៍ចុងក្រោយ</strong>
+              <p>រៀបចំជាលទ្ធផលមួយទំព័រ ដែលមើលងាយ និងចែករំលែកបាន។</p>
+            </div>
+          </div>
+        </div>
+
+        <p id="loadingMessage" class="meta-copy meta-copy--light meta-copy--center">ជាទូទៅ ប្រើពេលតែ 10-30 វិនាទី។</p>
+        <a id="retryLink" class="secondary-button secondary-button--ghost hidden" href="/">អាប់ឡូដម្តងទៀត</a>
+      </section>
+    </main>
+
+    <script src="/webapp.js" defer></script>
+    <script src="/loading.js" defer></script>
+  </body>
+</html>

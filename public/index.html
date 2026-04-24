@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BingoJob Cambodia | សាកមើលថា CV របស់អ្នក មានតម្លៃប៉ុន្មាន</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="page page--landing">
+    <main class="page-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark">B</div>
+          <div class="brand-copy">
+            <div class="brand-name">BingoJob Cambodia</div>
+            <div class="brand-note">ពិនិត្យតម្លៃ CV</div>
+          </div>
+        </div>
+      </header>
+
+      <section class="card hero-card hero-card--landing">
+        <div class="hero-copy">
+          <div class="hero-kicker">AI វាយតម្លៃ CV</div>
+          <h1 class="display-title">សាកមើលថា CV របស់អ្នក មានតម្លៃប៉ុន្មាន</h1>
+          <p class="hero-description">អាប់ឡូដ CV របស់អ្នក ហើយមើលភ្លាមថា តម្លៃប្រាក់ខែនៅទីផ្សាររបស់អ្នកស្ថិតនៅកម្រិតណា។ មិនបាច់បំពេញបែបបទទេ។</p>
+        </div>
+
+        <div class="cta-stack">
+          <button id="uploadTrigger" class="primary-button primary-button--full" type="button">
+            <span>អាប់ឡូដ CV របស់ខ្ញុំ</span>
+            <span class="button-arrow">→</span>
+          </button>
+          <p id="statusMessage" class="meta-copy meta-copy--center">ពេលអ្នកជ្រើសរើសឯកសាររួចហើយ យើងនឹងចាប់ផ្តើមវិភាគភ្លាម។</p>
+        </div>
+      </section>
+
+      <input id="filePicker" class="hidden-input" type="file" accept=".pdf,.doc,.docx,image/*" />
+    </main>
+
+    <script src="/webapp.js" defer></script>
+    <script src="/landing.js" defer></script>
+  </body>
+</html>

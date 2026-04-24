@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="km">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BingoJob Cambodia | តម្លៃ CV របស់អ្នកនៅទីផ្សារ</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Sans+Khmer:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body class="page page--report">
+    <main class="page-shell page-shell--report">
+      <section id="reportLoadingState" class="card state-card">
+        <div class="hero-kicker">កំពុងបើកលទ្ធផល</div>
+        <h1 class="state-title">កំពុងបើកលទ្ធផលរបស់អ្នក...</h1>
+        <p class="meta-copy">សូមរង់ចាំបន្តិច។</p>
+      </section>
+
+      <section id="reportView" class="hidden">
+        <header class="topbar topbar--report">
+          <div class="brand-lockup">
+            <div class="brand-mark">B</div>
+          <div class="brand-copy">
+            <div class="brand-name">BingoJob Cambodia</div>
+            <div class="brand-note">ពិនិត្យតម្លៃ CV</div>
+          </div>
+        </div>
+          <a class="secondary-button secondary-button--small" href="/">ពិនិត្យម្តងទៀត</a>
+        </header>
+
+        <section id="warningBanner" class="warning-card hidden">
+          <div class="warning-icon">!</div>
+          <div class="warning-copy">
+            <h2>សូមប្រុងប្រយ័ត្នចំពោះលទ្ធផលនេះ</h2>
+            <p id="warningText"></p>
+          </div>
+        </section>
+
+        <section class="report-hero-dark">
+          <div class="report-hero-dark__head">
+            <div class="report-grade-box">
+              <div id="gradeValue" class="report-grade-box__value">A</div>
+            </div>
+
+            <div class="report-grade-copy">
+              <div class="report-grade-copy__kicker">ការវាយតម្លៃសរុប</div>
+              <div id="roleLabel" class="report-role-caption">ការងារការិយាល័យទូទៅ</div>
+              <h1 id="marketPositionTitle" class="report-hero-dark__title">CV ដែលទីផ្សារចង់បាន</h1>
+              <p id="scoreLine" class="report-score-line">ពិន្ទុសរុប 82 / 100 · លើស 79% នៃអ្នកស្វែងរកការងារ</p>
+            </div>
+          </div>
+
+          <div class="report-salary-card">
+            <div class="report-salary-card__kicker">ការប៉ាន់ស្មានប្រាក់ខែប្រចាំខែ · ទីផ្សារកម្ពុជា</div>
+            <div id="salaryValue" class="report-salary-card__value">$640</div>
+            <div id="salaryMeta" class="report-salary-card__meta">ដុល្លារ / ខែ · ប្រហែល $285 - $970</div>
+
+            <div class="report-salary-track">
+              <span id="salaryFloor" class="report-salary-track__label">$200</span>
+              <div class="report-salary-track__rail">
+                <div id="salaryFill" class="report-salary-track__fill"></div>
+                <span id="salaryMarker" class="report-salary-track__marker"></span>
+              </div>
+              <span id="salaryCeiling" class="report-salary-track__label">$1200+</span>
+            </div>
+          </div>
+
+          <p id="summaryText" class="report-summary-text"></p>
+          <p id="disclaimerText" class="report-salary-card__disclaimer"></p>
+        </section>
+
+        <section class="card section-card section-card--radar">
+          <div class="section-heading section-heading--stack">
+            <h2>ការវាយតម្លៃ 5 វិមាត្រ</h2>
+            <p>មើលថា ផ្នែកណាខ្លះកំពុងជួយលើកតម្លៃប្រាក់ខែរបស់អ្នកឡើង។</p>
+          </div>
+
+          <div class="radar-showcase">
+            <div class="radar-card radar-card--premium">
+              <svg id="radarChart" viewBox="0 0 360 360" class="radar-chart" aria-hidden="true"></svg>
+            </div>
+
+            <div id="dimensionLegend" class="dimension-grid"></div>
+          </div>
+        </section>
+
+        <section class="card section-card">
+          <div class="section-heading section-heading--stack">
+            <h2>ចំណុចខ្លាំង 3 យ៉ាងរបស់អ្នក</h2>
+            <p>ទាំងនេះជាផ្នែកដែលអ្នកជ្រើសរើសការងារមើលឃើញបានងាយបំផុត។</p>
+          </div>
+          <div id="strengthList" class="stack-list"></div>
+        </section>
+
+        <section class="card section-card">
+          <div class="section-heading section-heading--stack">
+            <h2>ត្រូវធ្វើអ្វីបន្ទាប់ ដើម្បីឡើងតម្លៃ</h2>
+            <p>មិនចាំបាច់ធ្វើថ្មីទាំងអស់ទេ គ្រាន់តែធ្វើឱ្យផ្នែកដែលមានតម្លៃបំផុតមើលឃើញច្បាស់ជាងមុន។</p>
+          </div>
+          <div id="suggestionList" class="stack-list"></div>
+        </section>
+
+        <section class="card share-card">
+          <div class="section-heading section-heading--stack">
+            <h2>ចែករំលែកលទ្ធផលនេះ</h2>
+            <p>បង្កើតរូបភាពមួយសន្លឹក ហើយផ្ញើទៅមិត្តភក្តិ ដើម្បីមើលថា CV របស់អ្នកមានតម្លៃប៉ុន្មាន។</p>
+          </div>
+
+          <button id="shareButton" class="primary-button primary-button--full" type="button">
+            <span>បង្កើតរូបភាពសម្រាប់ចែករំលែក</span>
+            <span class="button-arrow">→</span>
+          </button>
+
+          <div id="shareResult" class="share-result hidden">
+            <img id="posterPreview" class="poster-preview" alt="រូបភាពសម្រាប់ចែករំលែក" />
+            <div class="share-actions">
+              <a id="shareLinkAnchor" class="secondary-button" href="#" target="_blank" rel="noreferrer">បើកតំណចែករំលែក</a>
+              <button id="copyLinkButton" class="secondary-button" type="button">ចម្លងតំណ</button>
+            </div>
+            <p id="shareStatus" class="meta-copy"></p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <script src="/webapp.js" defer></script>
+    <script src="/report.js" defer></script>
+  </body>
+</html>

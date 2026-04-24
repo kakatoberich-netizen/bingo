@@ -1,0 +1,11 @@
+node_modules
+storage
+.playwright-cli
+landing-check.png
+landing-final.png
+landing-shot.png
+report-final.png
+report-full.png
+report-shot.png
+report-white.png
+.DS_Store
